@@ -12,10 +12,10 @@ export function Rooms() {
       <div className="flex flex-col gap-10 ps-5 md:ps-10 lg:flex-row lg:items-center lg:gap-[2.625rem] lg:ps-[max(1.25rem,calc(50%-38.75rem))]">
         <div className="pe-5 md:pe-10 lg:w-[26.375rem] lg:shrink-0 lg:pe-0">
           <h2 id="rooms-title" className="mb-0 text-[2rem] leading-[1.2] font-bold text-highlight sm:text-[2.5rem]">
-            50+ Beautiful rooms inspiration
+            Spaces Made to Feel Like Home
           </h2>
           <p className="mt-2 mb-0 max-w-[23rem] font-medium text-[#616161]">
-            Our designer already made a lot of beautiful prototipe of rooms that inspire you
+            Explore calm, welcoming interiors and discover ideas for your next room refresh.
           </p>
           <Link href="/shop" className="btn mt-6 w-44 px-0 font-semibold whitespace-nowrap btn-primary">
             Explore More
