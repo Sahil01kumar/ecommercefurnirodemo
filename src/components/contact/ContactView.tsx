@@ -22,7 +22,7 @@ export function ContactView() {
     const { data, errors } = validate(event.currentTarget, rules);
     setErrors(errors);
     if (Object.keys(errors).length) return;
-    // demo: connect this to your email service or form backend
+    // Portfolio demo only: this form does not transmit or store messages.
     setSent(data.name);
     event.currentTarget.reset();
   }
@@ -34,8 +34,7 @@ export function ContactView() {
           Get In Touch With Us
         </h2>
         <p className="mx-auto mt-1.5 mb-0 max-w-[40.25rem] text-base leading-[1.5] text-[#9f9f9f]">
-          For More Information About Our Product &amp; Services. Please Feel Free To Drop Us An Email. Our Staff Always
-          Be There To Help You Out. Do Not Hesitate!
+          Have a question about this furniture-store concept? Send a note using the demo form below.
         </p>
       </div>
 
@@ -101,8 +100,7 @@ export function ContactView() {
             <p role="status" aria-live="polite" className="mt-4 mb-0 min-h-6">
               {sent && (
                 <span className="flex items-center gap-2 text-info">
-                  <CircleCheck className="size-5" aria-hidden="true" /> Thanks, {sent}! We&apos;ll get back to you
-                  within one business day.
+                  <CircleCheck className="size-5" aria-hidden="true" /> Thanks, {sent}! This is a demo form—your message has not been sent.
                 </span>
               )}
             </p>
