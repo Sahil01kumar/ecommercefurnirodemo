@@ -21,7 +21,7 @@ export function Hero() {
           <br /> New Collection
         </h1>
         <p className="mt-4 mb-0 max-w-[34rem] text-base leading-6 font-medium text-default sm:text-lg">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.
+          Bring warmth, balance and timeless character to every room with furniture selected for modern living.
         </p>
         <Link href="/shop" className="btn mt-8 w-full btn-lg btn-primary sm:w-auto lg:mt-[3.125rem]">
           Buy Now
