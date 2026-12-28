@@ -29,8 +29,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-30 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
       <div className="mx-auto flex h-8 max-w-[90rem] items-center justify-end border-b border-[#f1f1f1] px-5 md:px-10 xl:px-[3.375rem]">
-        <span className="text-[0.625rem] font-medium tracking-[0.12em] text-[#777] sm:text-[0.6875rem]">
-          Designed by <span className="font-semibold tracking-[0.08em] text-[#444]">YoungXCode Private Limited</span>
+        <span className="text-[0.625rem] font-semibold tracking-[0.12em] text-[#555] sm:text-[0.6875rem]">
+          Designed by <span className="font-bold tracking-[0.08em] text-[#222]">YoungXCode Private Limited</span>
         </span>
       </div>
       <div className="mx-auto flex h-[4.5rem] max-w-[90rem] items-center ps-5 pe-5 md:ps-10 md:pe-10 lg:h-[6.25rem] xl:ps-[3.375rem] xl:pe-[6.125rem]">
