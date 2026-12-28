@@ -1,0 +1,1 @@
+import { ComparisonView } from '@/components/compare/ComparisonView'; import { PageBanner } from '@/components/layout/PageBanner'; export default function ComparisonPage(){return <><PageBanner title="Product Comparison" crumbs={[{label:'Home',href:'/'},{label:'Comparison'}]}/><ComparisonView/></>}

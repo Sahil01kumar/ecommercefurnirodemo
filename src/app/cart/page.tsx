@@ -1,0 +1,1 @@
+import { CartView } from '@/components/cart/CartView'; import { PageBanner } from '@/components/layout/PageBanner'; export default function CartPage(){return <><PageBanner title="Cart" crumbs={[{label:'Home',href:'/'},{label:'Cart'}]}/><CartView/></>}

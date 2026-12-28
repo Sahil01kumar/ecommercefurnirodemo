@@ -1,0 +1,1 @@
+import { ContactView } from '@/components/contact/ContactView'; import { PageBanner } from '@/components/layout/PageBanner'; export default function ContactPage(){return <><PageBanner title="Contact" crumbs={[{label:'Home',href:'/'},{label:'Contact'}]}/><ContactView/></>}

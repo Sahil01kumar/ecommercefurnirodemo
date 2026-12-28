@@ -1,0 +1,1 @@
+import { CheckoutView } from '@/components/checkout/CheckoutView'; import { PageBanner } from '@/components/layout/PageBanner'; export default function CheckoutPage(){return <><PageBanner title="Checkout" crumbs={[{label:'Home',href:'/'},{label:'Checkout'}]}/><CheckoutView/></>}
