@@ -379,7 +379,7 @@ export const gallery = [
 ];
 
 export const footer = {
-  address: ['400 University Drive Suite 200 Coral Gables,', 'FL 33134 USA'],
+  address: ['Online furniture showroom concept', 'Created as a portfolio demo by YoungXCode'], 
   columns: [
     {
       title: 'Links',
@@ -402,10 +402,10 @@ export const footer = {
 };
 
 export const features = [
-  { icon: 'trophy', title: 'High Quality', text: 'crafted from top materials' },
-  { icon: 'warranty', title: 'Warranty Protection', text: 'Over 2 years' },
-  { icon: 'shipping', title: 'Free Shipping', text: 'Order over 150 $' },
-  { icon: 'support', title: '24 / 7 Support', text: 'Dedicated support' },
+  { icon: 'trophy', title: 'Thoughtful Design', text: 'Furniture ideas for modern spaces' },
+  { icon: 'warranty', title: 'Curated Rooms', text: 'Ideas for every corner of home' },
+  { icon: 'shipping', title: 'Explore the Collection', text: 'Browse furniture and décor concepts' },
+  { icon: 'support', title: 'Portfolio Experience', text: 'A digital storefront concept by YoungXCode' },
 ] as const;
 
 export const contact: {
@@ -414,12 +414,12 @@ export const contact: {
   lines: string[];
   href?: (line: string) => string;
 }[] = [
-  { icon: 'address', title: 'Address', lines: ['236 5th SE Avenue, New York NY10000, United States'] },
+  { icon: 'address', title: 'Showroom', lines: ['Online furniture showroom concept', 'India'] },
   {
     icon: 'phone',
     title: 'Phone',
-    lines: ['Mobile: +(84) 546-6789', 'Hotline: +(84) 456-6789'],
+    lines: ['Demo enquiry form available below'], 
     href: (line) => `tel:${line.replace(/[^\d+]/g, '')}`,
   },
-  { icon: 'hours', title: 'Working Time', lines: ['Monday-Friday: 9:00 - 22:00', 'Saturday-Sunday: 9:00 - 21:00'] },
+  { icon: 'hours', title: 'Demo Information', lines: ['Product names and prices are illustrative.', 'No real orders are processed.'] },
 ];
