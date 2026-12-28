@@ -417,9 +417,8 @@ export const contact: {
   { icon: 'address', title: 'Showroom', lines: ['Online furniture showroom concept', 'India'] },
   {
     icon: 'phone',
-    title: 'Phone',
-    lines: ['Demo enquiry form available below'], 
-    href: (line) => `tel:${line.replace(/[^\d+]/g, '')}`,
+    title: 'Enquiries',
+    lines: ['Use the sample form to leave a demo enquiry.'],
   },
   { icon: 'hours', title: 'Demo Information', lines: ['Product names and prices are illustrative.', 'No real orders are processed.'] },
 ];
