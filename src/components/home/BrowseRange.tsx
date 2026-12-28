@@ -10,7 +10,7 @@ export function BrowseRange() {
           Browse The Range
         </h2>
         <p className="mb-0 text-lg leading-[1.875rem] text-subtle sm:text-xl">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Explore considered pieces for the spaces where life happens.
         </p>
       </div>
 
